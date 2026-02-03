@@ -1,0 +1,6 @@
+Adafruit-GPIO
+numpy
+Pillow
+netifaces
+spidev
+lgpio
